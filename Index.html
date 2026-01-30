@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obioma Ogwuegbu - Email & Lifecycle Marketing Specialist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #C9A961;
+            --dark-navy: #1a2332;
+            --light-navy: #2d3e50;
+            --text-dark: #2c3e50;
+            --text-light: #5a6c7d;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: var(--white);
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { height: 50px; width: auto; }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover { color: var(--gold); }
+
+        /* Hero Section - Headline and Subheadline Aligned Left */
+        .hero {
+            background: linear-gradient(135deg, var(--dark-navy) 0%, var(--light-navy) 100%);
+            color: var(--white);
+            padding: 6rem 2rem;
+            text-align: left; 
+        }
+
+        .hero-content {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2.5rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 800px;
+            margin-left: 0; /* Changed from auto to 0 to align with headline */
+        }
+
+        /* Inline About Section */
+        .inline-about {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .about-image {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-content h2 { color: var(--gold); margin-bottom: 1rem; }
+
+        /* Proof & Certs */
+        .proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .proof-card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .client-logo {
+            height: 60px;
+            margin-bottom: 1rem;
+            object-fit: contain;
+        }
+
+        .hubspot-cert {
+            margin-top: 4rem;
+            text-align: center;
+            padding: 2rem;
+            border: 2px dashed #ff7a59;
+            border-radius: 10px;
+        }
+
+        .hubspot-logo {
+            width: 150px;
+            margin-bottom: 10px;
+        }
+
+        /* Organized Footer */
+        footer {
+            background: var(--dark-navy);
+            color: var(--white);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-grid {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1.5fr;
+            gap: 3rem;
+            text-align: left;
+        }
+
+        .footer-col h4 {
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 0.8rem; }
+        .footer-links a { color: #ccc; text-decoration: none; transition: 0.3s; }
+        .footer-links a:hover { color: var(--gold); }
+
+        .contact-info-list { list-style: none; color: #ccc; }
+        .contact-info-list li { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+
+        .cta-button {
+            background: var(--gold);
+            color: var(--white);
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover { background: #b0914d; transform: translateY(-3px); }
+
+        @media (max-width: 768px) {
+            .hero, .hero p { text-align: center; }
+            .about-grid, .footer-grid { grid-template-columns: 1fr; }
+            .footer-grid { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <img src="https://raw.githubusercontent.com/Blackbee85/email-baby/main/logo%202.png" alt="Logo" class="logo">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://docs.google.com/document/d/1v37gmeUpAWlIIVHY4YLd9BiGN1WC0yc9Edx2tsogwLw/edit?usp=sharing" target="_blank" class="cta-button">Case Studies</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="home">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Looking for an Email & Lifecycle Marketer Who Understands Deliverability, Timing, and Segmentation?</h1>
+                <p>When emails land in spam, arrive at the wrong time, or reach the wrong audience, performance suffers, regardless of effort. My work is focused on fixing those exact breakdowns through deliberate strategy.</p>
+                <a href="#contact" class="cta-button">Start a Project</a>
+            </div>
+        </section>
+
+        <section class="inline-about">
+            <div class="about-grid">
+                <img src="https://raw.githubusercontent.com/Blackbee85/email-baby/main/Photo1.jpg" alt="Obioma Ogwuegbu" class="about-image">
+                <div class="about-content">
+                    <h2>Meet Ogwuegbu Obioma</h2>
+                    <p>I am an Email & Lifecycle Marketing Specialist with two years of experience across SaaS, travel, and event-driven businesses.</p>
+                    <p>My approach prioritizes strategy over volume. I build customer-led systems focused on intentional messaging and automation designed to scale with your business.</p>
+                    <ul style="margin: 1rem 0; list-style: none;">
+                        <li>✅ Lifecycle & Retention Strategy</li>
+                        <li>✅ Behavioral Targeting</li>
+                        <li>✅ Marketing Automation Design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section style="background: var(--bg-light); padding: 5rem 2rem;">
+            <div class="container" style="max-width: 1100px; margin: 0 auto;">
+                <div class="proof-grid">
+                    <div class="proof-card">
+                        <img src="https://raw.githubusercontent.com/Blackbee85/email-baby/main/02%20travel.png" alt="O2 Travel" class="client-logo">
+                        <p><strong>20% conversion</strong><br>150+ email leads built from scratch</p>
+                    </div>
+                    <div class="proof-card">
+                        <img src="https://raw.githubusercontent.com/Blackbee85/email-baby/main/Luminevent%20logo.jpg" alt="Luminevent" class="client-logo">
+                        <p><strong>600 users</strong><br>60% from outreach</p>
+                    </div>
+                </div>
+
+                <div class="hubspot-cert">
+                    <img src="https://raw.githubusercontent.com/Blackbee85/email-baby/main/Hubspot%20logo.png" alt="HubSpot Logo" class="hubspot-logo">
+                    <p><strong>Certified Email Marketing Specialist</strong></p>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Expertise in HubSpot CRM & Automation Workflows</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="contact" style="padding: 5rem 2rem;">
+        <div style="max-width: 700px; margin: 0 auto; text-align: center;">
+            <h2 style="margin-bottom: 2rem;">Work With Me</h2>
+            <form id="contactForm" style="text-align: left; background: var(--bg-light); padding: 2rem; border-radius: 10px;">
+                <div style="margin-bottom: 1rem;">
+                    <label>Name</label>
+                    <input type="text" id="name" style="width: 100%; padding: 10px; margin-top: 5px;" required>
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label>Email</label>
+                    <input type="email" id="email" style="width: 100%; padding: 10px; margin-top: 5px;" required>
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label>Message</label>
+                    <textarea id="message" style="width: 100%; padding: 10px; height: 100px; margin-top: 5px;" required></textarea>
+                </div>
+                <button type="submit" class="cta-button" style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="https://raw.githubusercontent.com/Blackbee85/email-baby/main/logo%202.png" alt="Logo" style="height: 40px; margin-bottom: 1rem;">
+                <p style="color: #ccc;">Building deliberate, scalable email systems aligned with customer behavior.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="https://docs.google.com/document/d/1v37gmeUpAWlIIVHY4YLd9BiGN1WC0yc9Edx2tsogwLw/edit?usp=sharing" target="_blank">Case Studies</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="contact-info-list">
+                    <li>📧 Obiomaogwuegbu@outlook.com</li>
+                    <li>📱 +234 807 567 0235</li>
+                    <li>🔗 <a href="https://www.linkedin.com/in/ogwuegbu-obioma" target="_blank" style="color: var(--gold);">LinkedIn Profile</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem; border-top: 1px solid #333; padding-top: 2rem; font-size: 0.9rem; color: #777;">
+            &copy; 2026 Obioma Ogwuegbu. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            const subject = encodeURIComponent('Inquiry from ' + name);
+            const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+            window.location.href = 'mailto:Obiomaogwuegbu@outlook.com?subject=' + subject + '&body=' + body;
+        });
+    </script>
+</body>
+</html>
